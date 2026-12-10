@@ -2,7 +2,7 @@
 
 I'm a Fullstack Software Developer from Germany, mainly working with Java, Spring Boot and Flutter.
 
-Before moving into software development, I worked in logistics for eight years and studied Business Administration. I completed my second degree in Software Engineering while working full-time.
+Before moving into software development, I worked in logistics for five years and studied Business Administration. I completed my second degree in Software Engineering while working full-time.
 
 I'm particularly interested in backend development, software architecture, AI integration and the automation of business processes. I enjoy learning new technologies and working on projects that solve practical problems.
 
